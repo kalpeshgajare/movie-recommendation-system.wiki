@@ -31,6 +31,12 @@ Cosine similarity is great for sparse data (like rating matrices) because it com
 <img src="https://github.com/user-attachments/assets/ffabf701-7824-4e2d-b425-8742496a6a7b" width ="600"/>
 </p>
 
+## Accuracy Calculation
+Accuracy calculation for recommendations provided by model
+<p align="left">
+<img src="https://github.com/user-attachments/assets/a6a67165-2715-41b6-9a7a-43807b5fae2f" width ="600"/>
+</p>
+
 ## Conclusion
 
 When building a movie recommendation system, with recommendation method—k-NN Collaborative Filtering,  provides highly personalised recommendations by analyzing user behaviour, making it effective for established users and movies with sufficient rating data.
